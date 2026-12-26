@@ -1,0 +1,207 @@
+{
+ "slug": "infinite-dental-bengaluru",
+ "name": "Infinite Dental Care",
+ "short_name": "Infinite Dental",
+ "brand_mark": "I",
+ "tagline": "Multi-speciality Dental Clinic · Marathahalli",
+ "city": "Bengaluru",
+ "area": "Yemalur, Marathahalli",
+ "state": "Karnataka",
+ "pincode": "560037",
+ "address": "First floor, above Apollo Pharmacy, 24/2, Yemalur Main Road, Yemalur, Marathahalli, Bengaluru, Karnataka 560037",
+ "landmark": "Above Apollo Pharmacy, next to Altra Medicals, Yemalur Main Road",
+ "phone_display": "099455 55729",
+ "phone_tel": "+919945555729",
+ "whatsapp": null,
+ "email": null,
+ "rating": 4.9,
+ "review_count": 937,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Infinite+Dental+Care+Yemalur+Main+Road+Marathahalli+Bengaluru",
+ "maps_embed": null,
+ "site_url": "https://infinite-dental-bengaluru.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "9:30 AM – 7:30 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "9:30 AM – 7:00 PM"
+  }
+ ],
+ "hours_summary": "Mon–Sat 9:30 AM–7:30 PM · Sun 9:30 AM–7 PM",
+ "open_hours": {
+  "0": [
+   [
+    9.5,
+    19
+   ]
+  ],
+  "1": [
+   [
+    9.5,
+    19.5
+   ]
+  ],
+  "2": [
+   [
+    9.5,
+    19.5
+   ]
+  ],
+  "3": [
+   [
+    9.5,
+    19.5
+   ]
+  ],
+  "4": [
+   [
+    9.5,
+    19.5
+   ]
+  ],
+  "5": [
+   [
+    9.5,
+    19.5
+   ]
+  ],
+  "6": [
+   [
+    9.5,
+    19.5
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Annapoorna P.M.",
+  "role": "Dentist & Dental Surgeon",
+  "qualifications": "BDS",
+  "bio": [
+   "Dr. Annapoorna P.M. leads care at Infinite Dental Care, the multi-speciality clinic on Yemalur Main Road in Marathahalli. Patients repeatedly mention the same things in their reviews: treatment explained with full transparency, gentle extractions, and a clean, tidy clinic.",
+   "From single-sitting root canal treatment and clear aligner therapy to dentures, teeth whitening and oral surgery, her approach is unhurried — understand the problem first, then choose the treatment that actually fits."
+  ],
+  "focus": [
+   "Single-sitting Root Canal",
+   "Clear Aligners",
+   "Oral & Maxillofacial Surgery",
+   "Dentures & Whitening"
+  ]
+ },
+ "languages": [
+  "English"
+ ],
+ "services_listed": [
+  "root-canal",
+  "braces-aligners",
+  "dentures",
+  "cleaning-whitening",
+  "oral-surgery"
+ ],
+ "facilities": [
+  "Dental imaging",
+  "Wheelchair accessible",
+  "Waiting area for 4–5 patients"
+ ],
+ "consult_fee": "₹200",
+ "accent": {
+  "accent": "#0e7c9c",
+  "accent_d": "#0a5f78",
+  "accent_soft": "#e0f1f7",
+  "ink": "#08202b",
+  "ink_2": "#10333f",
+  "glow": "rgba(14,124,156,.22)"
+ },
+ "images": {
+  "hero": "3845624.jpg",
+  "about": "real-01.jpg",
+  "doctor": "4269361.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "3845624.jpg",
+   "4269370.jpg",
+   "3845189.jpg",
+   "6627562.jpg",
+   "3845763.jpg",
+   "6502306.jpg",
+   "4269692.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Multi-speciality dentistry in *Marathahalli*",
+   "explained with full transparency"
+  ],
+  "hero_sub": "Infinite Dental Care on Yemalur Main Road is rated 4.9 from 937 reviews. Single-sitting root canals, clear aligners, dentures and gentle extractions — with every step explained before treatment begins.",
+  "why_intro": "A neighbourhood clinic above Apollo Pharmacy that Bengaluru's east side rates 4.9 — here is why patients keep coming back.",
+  "why_points": [
+   [
+    "Rated 4.9 by 937 patients",
+    "One of the highest-rated dental clinics in the Marathahalli–Yemalur area, with reviews that praise transparency and gentle hands."
+   ],
+   [
+    "Open seven days a week",
+    "Monday to Saturday 9:30 AM–7:30 PM and Sunday till 7 PM — dental pain does not wait for Monday, and neither do we."
+   ],
+   [
+    "Clear aligners & single-sitting RCT",
+    "Modern options like Invisalign-style aligner therapy and single-visit root canal treatment, planned step by step."
+   ],
+   [
+    "Honest, economical care",
+    "Patients call the clinic economical compared to others in the area, with a ₹200 consultation and costs explained upfront."
+   ]
+  ],
+  "about_intro": "Infinite Dental Care is a multi-speciality dental clinic on Yemalur Main Road, Marathahalli — first floor, above Apollo Pharmacy, next to Altra Medicals.",
+  "about_paras": [
+   "Finding a dentist in east Bengaluru usually means choosing between a big hospital chain and a small neighbourhood clinic. Infinite Dental Care is the neighbourhood clinic done properly: multi-speciality care, dental imaging in-house, wheelchair access, and a team patients thank by name in their reviews.",
+   "Dr. Annapoorna P.M. and the Infinite Dental team handle everything from wisdom-tooth extractions that patients describe as over in seconds, to clear aligner treatment with retainer follow-up, single-sitting root canal treatment, complete and partial dentures, teeth whitening and oral & maxillofacial surgery.",
+   "The clinic is open all seven days — 9:30 AM to 7:30 PM Monday to Saturday, and till 7 PM on Sunday — because a broken tooth on a Sunday evening should not have to wait. Call 099455 55729 to book; appointments are recommended so you do not wait."
+  ],
+  "doctor_intro": "Dr. Annapoorna P.M., BDS, is known for explaining the whole procedure with full transparency — patients say so in their own words.",
+  "journey_intro": "From your first call to your final review visit, here is how treatment at Infinite Dental Care usually flows.",
+  "reviews_intro": "937 reviews, 4.9 average. A few words from patients who have actually sat in the chair.",
+  "location_note": "First floor, above Apollo Pharmacy on Yemalur Main Road, next to Altra Medicals — easy to reach from Marathahalli, Yemalur and HAL. Tap Directions for the exact pin.",
+  "footer_about": "Infinite Dental Care — multi-speciality dental clinic on Yemalur Main Road, Marathahalli, Bengaluru. Rated 4.9 from 937 reviews. Open seven days.",
+  "cta_title": "Tooth pain in Marathahalli?",
+  "cta_sub": "Call 099455 55729 — open today till 7:30 PM, Sunday till 7 PM. Consultation ₹200.",
+  "seo_title": "Infinite Dental Care, Marathahalli Bengaluru — Dentist in Yemalur | 4.9★ (937 reviews)",
+  "seo_desc": "Infinite Dental Care, Yemalur Main Road, Marathahalli, Bengaluru. Dr. Annapoorna P.M., BDS. Single-sitting RCT, clear aligners, dentures, whitening. Rated 4.9/937. Call 099455 55729."
+ },
+ "reviews": [
+  {
+   "name": "Shradha Subash",
+   "stars": 5,
+   "treatment": "Clear Aligners",
+   "text": "Completed my Invisalign treatment a month ago. I'm happy with the results. Thank you to the Infinite Dental team, especially Dr Annapoorna, for explaining the whole procedure with full transparency."
+  }
+ ],
+ "faqs": [
+  [
+   "Where exactly is Infinite Dental Care?",
+   "First floor, above Apollo Pharmacy, 24/2 Yemalur Main Road, Yemalur, Marathahalli, Bengaluru 560037 — next to Altra Medicals. Call 099455 55729 if you need help finding us."
+  ],
+  [
+   "Is the clinic open on Sunday?",
+   "Yes. Monday to Saturday 9:30 AM–7:30 PM, and Sunday 9:30 AM–7:00 PM."
+  ],
+  [
+   "What is the consultation fee?",
+   "₹200, as listed on the clinic's Practo profile. Treatment costs are explained after diagnosis — confirm on call for your specific case."
+  ],
+  [
+   "Do I need an appointment?",
+   "Appointments are recommended; walk-in patients may have to wait. Call 099455 55729 to book a slot."
+  ],
+  [
+   "Is the clinic wheelchair accessible?",
+   "Yes, the clinic is listed as wheelchair accessible, with a waiting area for 4–5 patients."
+  ],
+  [
+   "Do you offer clear aligners?",
+   "Yes — patients have completed aligner treatment here, including the retainer phase. Suitability is assessed after examination; call to discuss your case."
+  ]
+ ]
+}
